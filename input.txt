@@ -1,0 +1,5 @@
+moto 1 Yamaha Sport 200 1500000 05.2022 300 1000 true
+kvadr 2 Grizzly Offroad 50 800000 03.2021 90 20.5 2
+moped 3 Honda City 15 120000 08.2020 60 5.5 2g
+skuter 4 Suzuki City 40 600000 11.2023 120 400 2
+skuter 4 Suzuki City 40 600000 17.2023 120a 400 2

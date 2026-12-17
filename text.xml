@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<vehicles>
+  <vehicle type="moto">
+    <id>1</id>
+    <model>Yamaha</model>
+    <vehicleType>Sport</vehicleType>
+    <power>200.0</power>
+    <price>1500000.0</price>
+    <date>05.2022</date>
+    <speed>300.0</speed>
+    <cilindr>1000</cilindr>
+    <pacanger_seet>true</pacanger_seet>
+  </vehicle>
+  <vehicle type="kvadr">
+    <id>2</id>
+    <model>Grizzly</model>
+    <vehicleType>Offroad</vehicleType>
+    <power>50.0</power>
+    <price>800000.0</price>
+    <date>03.2021</date>
+    <speed>90.0</speed>
+    <fuel>20.5</fuel>
+    <headlights>2</headlights>
+  </vehicle>
+  <vehicle type="skuter">
+    <id>4</id>
+    <model>Suzuki</model>
+    <vehicleType>City</vehicleType>
+    <power>40.0</power>
+    <price>600000.0</price>
+    <date>11.2023</date>
+    <speed>120.0</speed>
+    <cilindr>400</cilindr>
+    <headlights>2</headlights>
+  </vehicle>
+  <vehicle type="moto">
+    <id>12</id>
+    <model>12</model>
+    <vehicleType>12</vehicleType>
+    <power>12.0</power>
+    <price>12.0</price>
+    <date>05.0003</date>
+    <speed>123.0</speed>
+    <cilindr>12</cilindr>
+    <pacanger_seet>true</pacanger_seet>
+  </vehicle>
+</vehicles>

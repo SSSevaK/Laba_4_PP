@@ -1,0 +1,5 @@
+type id model vehicle_type power price date speed add_1 add_2
+moto M001 Yamaha Sport 200 1500000 05.2022 300 1000 true
+kvadr K001 Grizzly Offroad 50 800000 03.2021 90 20.5 2
+moped MP001 Honda City 15 120000 08.2020 60 5.5 2
+skuter S001 Suzuki City 40 600000 11.2023 120 400 2
