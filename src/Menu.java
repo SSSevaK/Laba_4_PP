@@ -370,65 +370,46 @@ import javax.crypto.SecretKey;
                             Date date = format.parse(scan.nextLine());
                             System.out.print("Скорость: ");
                             double speed = scan.nextDouble();
-                            VehicleBuilder builder = null;
+                            VehicleDirector director = new VehicleDirector();
+                            Vehicle vehicle = null;
                             if (type == 1)
                             {
-                                MotoBuilder motoBuilder = new MotoBuilder();
-                                builder = motoBuilder;
-                                builder.reset();
                                 System.out.print("Цилиндры: ");
                                 int cilindr = scan.nextInt();
                                 System.out.print("Пассажирское сиденье (true/false): ");
                                 boolean seat = scan.nextBoolean();
-                                motoBuilder.setCilindr(cilindr);
-                                motoBuilder.setPacangerSeet(seat);
+                                MotoBuilder motoBuilder = new MotoBuilder();
+                                vehicle = director.constructMoto(motoBuilder, id, model, vehicle_type,power, price, date, speed, cilindr, seat);
                             }
                             else if (type == 2)
                             {
-                                KvadrBuilder kvadrBuilder = new KvadrBuilder();
-                                builder = kvadrBuilder;
-                                builder.reset();
                                 System.out.print("Топливо: ");
                                 double fuel = scan.nextDouble();
                                 System.out.print("Количество фар: ");
                                 int headlights = scan.nextInt();
-                                kvadrBuilder.setFuel(fuel);
-                                kvadrBuilder.setHeadlights(headlights);
+                                KvadrBuilder kvadrBuilder = new KvadrBuilder();
+                                vehicle = director.constructKvadr(kvadrBuilder, id, model, vehicle_type, power, price, date, speed, fuel, headlights);
                             }
                             else if (type == 3)
                             {
-                                ModepBuilder mopedBuilder = new ModepBuilder();
-                                builder = mopedBuilder;
-                                builder.reset();
                                 System.out.print("Топливо: ");
                                 double fuel = scan.nextDouble();
                                 System.out.print("Пассажирские места: ");
                                 int seat = scan.nextInt();
-                                mopedBuilder.setFuel(fuel);
-                                mopedBuilder.setPacangerSeet(seat);
+                                ModepBuilder mopedBuilder = new ModepBuilder();
+                                vehicle = director.constructMoped(mopedBuilder, id, model, vehicle_type, power, price, date, speed, fuel, seat);
                             }
                             else if (type == 4)
                             {
-                                ScuterBuilder skuterBuilder = new ScuterBuilder();
-                                builder = skuterBuilder;
-                                builder.reset();
                                 System.out.print("Цилиндры: ");
                                 int cilindr = scan.nextInt();
                                 System.out.print("Количество фар: ");
                                 int headlights = scan.nextInt();
-                                skuterBuilder.setCilindr(cilindr);
-                                skuterBuilder.setHeadlights(headlights);
+                                ScuterBuilder skuterBuilder = new ScuterBuilder();
+                                vehicle = director.constructSkuter(skuterBuilder, id, model, vehicle_type, power, price, date, speed, cilindr, headlights);
                             }
-                            if (builder != null)
+                            if (vehicle != null)
                             {
-                                builder.setId(id);
-                                builder.setModel(model);
-                                builder.setType(vehicle_type);
-                                builder.setPower(power);
-                                builder.setPrice(price);
-                                builder.setDate(date);
-                                builder.setSpeed(speed);
-                                Vehicle vehicle = builder.getResult();
                                 storage.add(vehicle);
                                 System.out.println(vehicle);
                             }

@@ -31,4 +31,16 @@ public class jsonFile
             System.out.println("Ошибка вывода JSON: " + e.getMessage());
         }
     }
+    public static void readJson(String fileName, add_remove_vehicle storage) throws IOException
+    {
+        ObjectMapper mapper = new ObjectMapper();
+
+        List<Vehicle> list = mapper.readValue(
+                new File(fileName),
+                new TypeReference<List<Vehicle>>() {}
+        );
+
+        for (Vehicle v : list)
+            storage.add(v);
+    }
 }

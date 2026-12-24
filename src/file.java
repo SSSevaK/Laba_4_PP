@@ -24,7 +24,7 @@ public class file
         try (BufferedReader reader = new BufferedReader(new FileReader(file_name)))
         {
             String temp_str;
-            int lineNumber = 1;
+            int lineNumber = 0;
             while ((temp_str = reader.readLine()) != null)
             {
                 lineNumber++;
